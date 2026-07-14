@@ -1,0 +1,47 @@
+# ============================================================
+# Banana Project - Dependencies
+# Python: 3.10.11  |  Venv: integration/venv
+# ============================================================
+
+# --- Core Vision Libraries ---
+opencv-python==4.11.0.86
+numpy==1.26.4
+pillow==12.1.1
+
+# --- PyTorch + Torchvision (CUDA 11.8 build) ---
+# Install via: pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+torch==2.7.1+cu118
+torchvision==0.22.1+cu118
+
+# --- YOLO / Ultralytics ---
+ultralytics==8.4.24
+
+# --- Streamlit & WebRTC ---
+streamlit==1.55.0
+streamlit-webrtc==0.64.5
+av==16.1.0
+
+# --- Deep Learning & Augmentation ---
+timm==1.0.25
+albumentations==2.0.8
+
+# --- Additional Required Modules ---
+matplotlib==3.10.8
+tqdm==4.67.3
+requests==2.32.5
+scipy==1.15.3
+
+# --- Supporting Dependencies (auto-installed) ---
+aiortc==1.14.0
+aioice==0.10.2
+safetensors==0.7.0
+huggingface_hub==1.7.2
+
+# ============================================================
+# How to create the venv and run:
+#   python -m venv venv
+#   .\venv\Scripts\activate
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+#   pip install -r dependencies.txt
+#   streamlit run app.py
+# ============================================================

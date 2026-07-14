@@ -1,0 +1,6 @@
+__pycache__/
+.vscode/
+mediamtx_v1.15.5_windows_amd64/
+models/
+snapshots/
+venv/
